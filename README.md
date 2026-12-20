@@ -1,56 +1,48 @@
 <div align="center">
-  <!-- Banner de bienvenida -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb7b2&height=160&section=header&text=¡Hola,%20Mundo!%20✨&fontSize=40&fontColor=fff&animation=fadeIn" />
 
-  <p><i>🌸 Estudiante de ingeniería, creadora de código y amante de los detalles bonitos 🌸</i></p>
+# Hola, soy Gabriela 👋
 
-  <!-- Insignias de contacto en tonos pastel -->
-  <a href="https://github.com/TU_USUARIO_AQUÍ">
-    <img src="https://img.shields.io/badge/GitHub-Perfil-ffb7b2?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:tu-correo@example.com">
-    <img src="https://img.shields.io/badge/Email-Contacto-ffdac1?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+### Estudiante de Ingeniería Mecatrónica · Universidad Anáhuac México Sur
+
+Construyo software e interfaces para sistemas de ingeniería: visualización 3D,
+aplicaciones web y, próximamente, monitoreo industrial y mantenimiento predictivo.
+
+*Mechatronics engineering student building software and interfaces for engineering systems.*
+
 </div>
 
 ---
 
-### 🌷 Sobre mí
-- 💻 **Actualmente aprendiendo:** Nuevas formas de hacer que el código funcione (¡y se vea hermoso!).
-- 🛠️ **Mis herramientas favoritas:** Python, LaTeX, Git y mucho café con leche.
-- 🎨 **Me encanta:** Diseñar interfaces, automatizar procesos y crear sistemas creativos.
-- 🎧 **Música en bucle:** Lofi beats y synthwave suave.
+## Enfoque actual
 
----
+- **Visualización de ingeniería:** simuladores e interfaces 3D interactivas con React y Three.js.
+- **Aplicaciones web:** React, TypeScript y Next.js, con especial atención al diseño de interfaz.
+- **Mecatrónica aplicada:** Python, C++ y Arduino, orientados a sistemas embebidos, interfaces analógicas/digitales y máquinas eléctricas.
+- **Ruta industrial:** monitoreo de máquinas, mantenimiento predictivo, visión artificial y gemelos digitales para manufactura.
 
-### 🧸 Mis Tecnologías y Herramientas
+## Proyectos destacados
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/LaTeX-47A141?style=flat-square&logo=latex&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
-</div>
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| [Simulador de calorímetros 3D](https://github.com/Gabriellacolun/simulador-calorimetros-3d) | Visualización interactiva de un detector tipo ATLAS: módulos de calorímetro, campo magnético solenoidal y trazas de eventos de colisión con controles en tiempo real. | React, Three.js, React Three Fiber, Leva, Vite |
+| [Pixelboard](https://github.com/Gabriellacolun/pixelboard) | Tablero Kanban con arrastrar y soltar, columnas y tareas editables y persistencia local. Base para futuros sistemas de gestión de producción y mantenimiento. | Next.js, TypeScript, Tailwind CSS, dnd-kit |
+| [Kitty Tasks](https://github.com/Gabriellacolun/kitty-todo-app) | Gestor de tareas con progreso diario, calendario de días completados, persistencia local y retroalimentación visual y sonora. | React, Vite, CSS |
+| [Pudding Weather](https://github.com/Gabriellacolun/pudding-weather-app) | Aplicación del clima con geolocalización, pronóstico semanal y temas visuales dinámicos según las condiciones. | JavaScript, HTML, CSS, OpenWeatherMap API |
 
----
+## Tecnologías
 
-### 📊 Estadísticas y Actividad
+**Lenguajes:** Python · C++ · TypeScript · JavaScript · LaTeX  
+**Web:** React · Next.js · Vite · Tailwind CSS · Three.js  
+**Ingeniería:** Arduino · Git · GitHub · VS Code
 
-<div align="center">
-  <!-- Estadísticas generales con colores limpios y sin conflicto -->
-  <img src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO_AQUÍ&show_icons=true&hide_border=true&bg_color=181824&title_color=ffb7b2&icon_color=ffdac1&text_color=ffffff&cache_seconds=86400" height="180" />
-  
-  <!-- Racha de contribuciones -->
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=TU_USUARIO_AQUÍ&hide_border=true&background=181824&stroke=ffb7b2&ring=ffdac1&fire=ffb7b2&currStreakLabel=ffb7b2&sideLabels=true" height="180" />
-</div>
+## Actualmente
 
----
+- Preparándome para un semestre enfocado en transformadas integrales, dinámica de sistemas mecatrónicos, sistemas embebidos, máquinas eléctricas e interfaces analógicas y digitales.
+- Diseñando una plataforma de monitoreo y mantenimiento predictivo para motores y máquinas, pensada para laboratorios, talleres y PyMEs manufactureras.
+- Interesada en oportunidades de servicio social, prácticas profesionales y proyectos de automatización, datos industriales y visión artificial.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/platzi/platzi/master/tree.png" height="80" width="80" alt="Platzi tree" />
-  <p><i>¡Gracias por pasar por aquí! Que tengas un día maravilloso 💖</i></p>
-  
-  <img src="https://komarev.com/ghpvc/?username=TU_USUARIO_AQUÍ&color=ffb7b2&style=flat-square&label=Visitas+magicas" alt="contador de visitas" />
+
+📍 Ciudad de México · [GitHub](https://github.com/Gabriellacolun)
+
 </div>
