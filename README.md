@@ -1,48 +1,43 @@
 <div align="center">
 
-# Hola, soy Gabriela 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7B2,50:FBCFE8,100:C8B6E2&height=150&section=header&text=¡Hola!%20Soy%20Gabriela%20✨&fontSize=38&fontColor=ffffff&animation=fadeIn" />
 
-### Estudiante de Ingeniería Mecatrónica · Universidad Anáhuac México Sur
+**Ingeniería Mecatrónica · Universidad Anáhuac México Sur** 🌸
 
-Construyo software e interfaces para sistemas de ingeniería: visualización 3D,
-aplicaciones web y, próximamente, monitoreo industrial y mantenimiento predictivo.
-
-*Mechatronics engineering student building software and interfaces for engineering systems.*
+*Interfaces bonitas para sistemas de ingeniería serios.*
 
 </div>
 
----
+Me encanta el punto donde se cruzan la mecatrónica y el diseño: simuladores 3D, dashboards y apps con identidad pastel y pixel art, construidas con la mira puesta en la industria —monitoreo de máquinas, mantenimiento predictivo y gemelos digitales.
 
-## Enfoque actual
+### 💻 Mis proyectos
 
-- **Visualización de ingeniería:** simuladores e interfaces 3D interactivas con React y Three.js.
-- **Aplicaciones web:** React, TypeScript y Next.js, con especial atención al diseño de interfaz.
-- **Mecatrónica aplicada:** Python, C++ y Arduino, orientados a sistemas embebidos, interfaces analógicas/digitales y máquinas eléctricas.
-- **Ruta industrial:** monitoreo de máquinas, mantenimiento predictivo, visión artificial y gemelos digitales para manufactura.
+- 🔭 **[Simulador de calorímetros 3D](https://github.com/Gabriellacolun/simulador-calorimetros-3d)** — detector tipo ATLAS interactivo con campo magnético y trazas de colisiones. *React · Three.js*
+- 📋 **[Pixelboard](https://github.com/Gabriellacolun/pixelboard)** — tablero Kanban con drag & drop y persistencia local. *Next.js · TypeScript*
+- 🐱 **[Kitty Tasks](https://github.com/Gabriellacolun/kitty-todo-app)** — tareas con progreso diario, calendario de constancia y soniditos. *React · Vite*
+- 🍮 **[Pudding Weather](https://github.com/Gabriellacolun/pudding-weather-app)** — clima con geolocalización y temas que cambian con el cielo. *JavaScript · API REST*
 
-## Proyectos destacados
-
-| Proyecto | Descripción | Tecnologías |
-| --- | --- | --- |
-| [Simulador de calorímetros 3D](https://github.com/Gabriellacolun/simulador-calorimetros-3d) | Visualización interactiva de un detector tipo ATLAS: módulos de calorímetro, campo magnético solenoidal y trazas de eventos de colisión con controles en tiempo real. | React, Three.js, React Three Fiber, Leva, Vite |
-| [Pixelboard](https://github.com/Gabriellacolun/pixelboard) | Tablero Kanban con arrastrar y soltar, columnas y tareas editables y persistencia local. Base para futuros sistemas de gestión de producción y mantenimiento. | Next.js, TypeScript, Tailwind CSS, dnd-kit |
-| [Kitty Tasks](https://github.com/Gabriellacolun/kitty-todo-app) | Gestor de tareas con progreso diario, calendario de días completados, persistencia local y retroalimentación visual y sonora. | React, Vite, CSS |
-| [Pudding Weather](https://github.com/Gabriellacolun/pudding-weather-app) | Aplicación del clima con geolocalización, pronóstico semanal y temas visuales dinámicos según las condiciones. | JavaScript, HTML, CSS, OpenWeatherMap API |
-
-## Tecnologías
-
-**Lenguajes:** Python · C++ · TypeScript · JavaScript · LaTeX  
-**Web:** React · Next.js · Vite · Tailwind CSS · Three.js  
-**Ingeniería:** Arduino · Git · GitHub · VS Code
-
-## Actualmente
-
-- Preparándome para un semestre enfocado en transformadas integrales, dinámica de sistemas mecatrónicos, sistemas embebidos, máquinas eléctricas e interfaces analógicas y digitales.
-- Diseñando una plataforma de monitoreo y mantenimiento predictivo para motores y máquinas, pensada para laboratorios, talleres y PyMEs manufactureras.
-- Interesada en oportunidades de servicio social, prácticas profesionales y proyectos de automatización, datos industriales y visión artificial.
+### 🛠️ Con qué trabajo
 
 <div align="center">
 
-📍 Ciudad de México · [GitHub](https://github.com/Gabriellacolun)
+<img src="https://img.shields.io/badge/Python-FFB7B2?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/C%2B%2B-C8B6E2?style=flat-square&logo=c%2B%2B&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-A7C7E7?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/React-B5EAD7?style=flat-square&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Three.js-F2D5E5?style=flat-square&logo=threedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Arduino-FFDAC1?style=flat-square&logo=arduino&logoColor=white" />
+<img src="https://img.shields.io/badge/LaTeX-E2C8D8?style=flat-square&logo=latex&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F4ACB7?style=flat-square&logo=git&logoColor=white" />
+
+</div>
+
+### 🌱 Ahora mismo
+
+Preparándome para un semestre de transformadas integrales, dinámica, sistemas embebidos, máquinas eléctricas e interfaces —y diseñando una plataforma de mantenimiento predictivo para motores. Busco oportunidades de **servicio social y prácticas** en automatización, datos industriales y visión artificial.
+
+<div align="center">
+
+📍 Ciudad de México · café con leche y lofi de fondo ☕🎧
 
 </div>
